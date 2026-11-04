@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: explainer-camera-world-handoff
+expected_outcome: |
+  An .aep built in After Effects from explainer.js where the camera move is one control layer (a null or
+  AE camera) with a handful of keys at the holds that the board, labels, string, photo and note follow;
+  the photo and the note are separate editable groups (precomps) that drop in at 3.0s and 6.2s; the note's
+  text "Found it at dawn." is a live text layer whose words appear at the cues.json times; the red string
+  draws on from 1.6s; the narration is in the comp; and AE stills were compared with the original frames.
+context:
+  scaffold_script: place-files.sh

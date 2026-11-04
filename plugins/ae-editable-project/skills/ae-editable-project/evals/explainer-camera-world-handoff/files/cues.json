@@ -1,0 +1,11 @@
+{
+  "narration": [
+    { "t": 0.4, "end": 2.9, "text": "Two places on the map." },
+    { "t": 3.2, "end": 6.0, "text": "The photo was taken at the quarry, at dawn." },
+    { "t": 6.4, "end": 9.4, "text": "And the note says it all." }
+  ],
+  "string_draw": 1.6,
+  "photo_drop": 3.0,
+  "note_drop": 6.2,
+  "note_words": [7.0, 7.35, 7.6, 8.05]
+}

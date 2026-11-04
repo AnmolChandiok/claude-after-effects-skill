@@ -1,0 +1,18 @@
+{
+  "name": "claude-after-effects-skill",
+  "owner": { "name": "AnmolChandiok", "url": "https://github.com/AnmolChandiok" },
+  "metadata": {
+    "description": "Claude skills for turning code-made motion videos into fully editable After Effects projects.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ae-editable-project",
+      "source": "./plugins/ae-editable-project",
+      "description": "Turn a video rendered from code (canvas, JS, Python, SVG) into a native, fully editable After Effects project: live text, shape layers, precomps, a keyframed camera null, toggleable look layers, audio and narration markers.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": ["after-effects", "aep", "motion-graphics", "extendscript", "video", "animation", "canvas"]
+    }
+  ]
+}

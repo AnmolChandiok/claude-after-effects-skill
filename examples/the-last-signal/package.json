@@ -1,0 +1,7 @@
+{
+  "name": "the-last-signal-example",
+  "private": true,
+  "description": "A motion video drawn entirely in code, plus its After Effects export.",
+  "license": "MIT",
+  "dependencies": { "@napi-rs/canvas": "^1.1.0", "ffmpeg-static": "^5.3.0" }
+}

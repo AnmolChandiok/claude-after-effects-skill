@@ -1,0 +1,10 @@
+{
+  "name": "ae-editable-project",
+  "version": "1.0.0",
+  "description": "Turn a video rendered from code into a native, fully editable After Effects project (.aep) — the AE equivalent of a layered PSD.",
+  "author": { "name": "AnmolChandiok", "url": "https://github.com/AnmolChandiok" },
+  "homepage": "https://github.com/AnmolChandiok/claude-after-effects-skill",
+  "repository": "https://github.com/AnmolChandiok/claude-after-effects-skill",
+  "license": "MIT",
+  "keywords": ["after-effects", "aep", "motion-graphics", "extendscript", "video", "animation", "canvas", "claude-skill"]
+}
