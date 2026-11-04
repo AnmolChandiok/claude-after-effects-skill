@@ -1,0 +1,8 @@
+node_modules/
+out/
+ae/
+*.aep
+*.mp4
+*.build-log.txt
+.DS_Store
+*-workspace/

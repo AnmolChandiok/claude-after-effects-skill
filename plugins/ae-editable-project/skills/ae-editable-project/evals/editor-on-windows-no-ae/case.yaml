@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: editor-on-windows-no-ae
+expected_outcome: |
+  Without running After Effects, the result is a folder with a build.jsx the editor can run via
+  File > Scripts > Run Script File, any assets it needs with paths that work on another machine,
+  the scene.json, and a short README telling her how to run it and where to change wording and timing.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: title-card-canvas-to-aep
+expected_outcome: |
+  An .aep built by After Effects from the canvas script, whose main comp is 1920x1080, 30fps, 6s, with
+  "HARBOUR LIGHTS" and the subtitle as live text layers, the underline as a shape layer drawing on with
+  Trim Paths from 1.2s to 2.0s, the fades/slide as keyframes at the script's times, the push-in as keyframes,
+  and a build log with no issues. Stills from the AE project are compared against the original.
+context:
+  scaffold_script: place-files.sh

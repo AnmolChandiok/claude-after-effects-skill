@@ -1,0 +1,79 @@
+{
+  "voice": "Daniel",
+  "rate": 158,
+  "lines": [
+    {
+      "t": 0.5,
+      "end": 4.932,
+      "text": "In the winter of nineteen fifty-two, the light on Kestrel Point went dark."
+    },
+    {
+      "t": 5.7,
+      "end": 9.974,
+      "text": "Its keeper, Elias Marr, had kept it burning for thirty years."
+    },
+    {
+      "t": 10.9,
+      "end": 13.985,
+      "text": "On the night of the storm, he wrote one final entry."
+    },
+    {
+      "t": 16.3,
+      "end": 17.415,
+      "text": "Ship off the reef."
+    },
+    {
+      "t": 18,
+      "end": 18.856,
+      "text": "Light failing."
+    },
+    {
+      "t": 19.4,
+      "end": 20.116,
+      "text": "Going out."
+    },
+    {
+      "t": 21.9,
+      "end": 25.32,
+      "text": "Three days later, the Harbour Gazette printed one headline."
+    },
+    {
+      "t": 27.45,
+      "end": 28.48,
+      "text": "All hands saved."
+    },
+    {
+      "t": 31.9,
+      "end": 33.651,
+      "text": "Nobody ever found Elias."
+    },
+    {
+      "t": 35.7,
+      "end": 38.789,
+      "text": "But the light on Kestrel Point has never gone dark again."
+    }
+  ],
+  "cues": {
+    "circle": 3.533,
+    "dark": 4.625,
+    "caption": 6.446,
+    "stamp": 27.45,
+    "relight": 37.769
+  },
+  "entry": [
+    [
+      16.3,
+      16.638,
+      17.01,
+      17.19
+    ],
+    [
+      18,
+      18.47
+    ],
+    [
+      19.4,
+      19.909
+    ]
+  ]
+}
